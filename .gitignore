@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.venv/
+
+# Output files
+variables.txt
+paths.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
